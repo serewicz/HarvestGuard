@@ -55,9 +55,11 @@ equipment
 ([NSA CNSA 2.0 advisory, September 2022](https://media.defense.gov/2022/Sep/07/2003071834/-1/-1/0/CSA_CNSA_2.0_ALGORITHMS_.PDF)).
 
 The October 2026 FAQ (version 2.2) states that CNSS Policy 15 requires CNSA 2.0
-algorithms in all new national security system acquisitions from 2027-01-01, and
-that by December 31, 2031, CNSA 2.0 algorithms are mandated for use, unless
-otherwise noted
+algorithms in all new national security system acquisitions from 2027-01-01. The
+FAQ adds: "By December 31, 2030, all NSS equipment and services that cannot
+support CNSA 2.0 must be phased out unless otherwise granted an exception." It
+also states that by December 31, 2031, CNSA 2.0 algorithms are mandated for use,
+unless otherwise noted
 ([NSA CNSA 2.0 and Quantum Computing FAQ, version 2.2, October 2026](https://media.defense.gov/2022/Sep/07/2003071836/-1/-1/0/CSI_CNSA_2.0__FAQ_v2.2.PDF)).
 
 ## US federal direction
