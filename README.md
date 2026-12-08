@@ -8,10 +8,15 @@
 
 Built by [Timothy Serewicz](https://www.linkedin.com/in/serewicz/). Executive Technology Advisor & Fractional CTO.
 
-HarvestGuard helps teams answer three practical questions: **what cryptographic
-assets are present, where were they observed, and what evidence supports each
-finding?** It keeps observed facts separate from inference and leaves risk,
-readiness, and remediation decisions to qualified human review.
+**Start here**
+
+- **Who it is for:** teams and reviewers who need evidence about the cryptographic assets in a codebase or system, for technology diligence and post-quantum migration planning.
+- **What you get:** evidence for each cryptographic asset found, showing what was observed, where it was observed, and what supports the finding.
+- **Try it in about a minute:** clone the repository and run the safe demo in [step 4](#4-try-the-safe-repository-demo): `harvestguard scan demo/sample_target --type all --summary`.
+
+Talk to Tim about a PQC readiness assessment: tim@serewicz.com. This is advisory work, separate from the open-source tool (see [Advisory work](SUPPORT.md#advisory-work)). The tool does not determine quantum readiness.
+
+Why now: [Why quantum readiness now](docs/WHY_QUANTUM_READINESS_NOW.md).
 
 ## Quickstart
 
@@ -230,6 +235,11 @@ Post-quantum migration planning needs a defensible inventory before teams can
 reason about dependencies, timelines, or change. HarvestGuard contributes that
 first layer: bounded observations from supported targets, confidence and
 coverage limits, and evidence that reviewers can inspect.
+
+HarvestGuard helps teams answer three practical questions: **what cryptographic
+assets are present, where were they observed, and what evidence supports each
+finding?** It keeps observed facts separate from inference and leaves risk,
+readiness, and remediation decisions to qualified human review.
 
 It does **not** measure runtime exposure, crypto-agility, exploitability, or
 business impact, and it does not determine quantum readiness or prescribe a
